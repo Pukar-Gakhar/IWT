@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<head>
+    <title>College Student Portal</title>
+</head>
+<body bgcolor="beige">
+        <h1 align="center">UNIVERSITY STUDENT PORTAL</h1>
+        <p align="center">Welcome to your academic dashboard. Manage your courses and campus updates below.</p>
+    
+        <h3 align="center">
+            <a href="#dashboard">Dashboard</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#schedule">Class Schedule</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#announcements">Announcements</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#registration">Registration</a>
+        </h3>
+
+    <h2 id="dashboard">Student Dashboard</h2>
+    <p>Use the action buttons below to manage your student profile and academic records.</p>
+    <p>
+        <button type="button">View Semester Grades</button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="button">Download Class Timetable</button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="button">Pay Outstanding Tuition</button>
+    </p>
+
+    <h2 id="schedule">Weekly Class Schedule</h2>
+    <p>Review your upcoming lecture timeline for the current academic week. Students are required to attend the lectures according to their respective Class Schedule.</p>
+    <table border="1" cellpadding="6" cellspacing="0" width="100%">
+        <tr>
+            <th>Time Slot</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+        <tr>
+            <td><b>09:00 AM - 10:30 AM</b></td>
+            <td>Web Development</td>
+            <td>Data Structures</td>
+            <td>Web Development</td>
+            <td>Data Structures</td>
+            <td>Lab Session</td>
+        </tr>
+        <tr>
+            <td><b>10:45 AM - 12:15 PM</b></td>
+            <td>Mathematics</td>
+            <td>Cyber Security</td>
+            <td>Mathematics</td>
+            <td>Cyber Security</td>
+            <td>Library Hour</td>
+        </tr>
+        <tr>
+            <td><b>01:30 PM - 03:00 PM</b></td>
+            <td>Business Basics</td>
+            <td>UI/UX Design</td>
+            <td>Business Basics</td>
+            <td>UI/UX Design</td>
+            <td>Project Guide</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2 id="announcements">Latest Campus Announcements</h2>
+    <ul>
+        <li><strong>Final Examinations:</strong> The official winter session exam schedule has been posted on the notice board.</li>
+        <br>
+        <li><strong>Winter Holidays:</strong> The campus will remain fully closed from December 24th until January 3rd.</li>
+    </ul>
+
+    <h2 id="registration">Course Registration Form</h2>
+    <p>Please fill out this form completely to request your elective subject for this semester.</p>
+    
+    <form>
+            Full Name:
+            <input type="text" id="student-name" name="studentName" size="25" placeholder="Enter your full name" required>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Student ID Number:
+            <input type="text" id="student-id" name="studentID" size="25" placeholder="e.g., STU-12345" required>
+            <br><br>
+
+            <b>Choose an Elective Subject:</b>
+            <br><br>
+            <input type="radio">
+            Introduction to Data Science
+            &nbsp;
+            <input type="radio">
+            Business Management Basics
+            &nbsp;
+            <input type="radio">
+            Fundamentals of Cyber Security
+            <br><br>
+
+
+        <p>
+            <input type="submit" value="Submit Registration">
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="reset" value="Reset Form Fields">
+        </p>
+    </form>
+
+    <footer align="center">2026 University Portal System. All rights reserved.</footer>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<head>
+    <title>College Student Portal</title>
+</head>
+<body bgcolor="beige">
+        <h1 align="center">UNIVERSITY STUDENT PORTAL</h1>
+        <p align="center">Welcome to your academic dashboard. Manage your courses and campus updates below.</p>
+    
+        <h3 align="center">
+            <a href="#dashboard">Dashboard</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#announcements">Announcements</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#registration">Registration</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="#alerts">System Feedback</a>
+        </h3>
+
+    <h2 id="dashboard">Student Dashboard</h2>
+    <p>Use the action buttons below to manage your student profile and academic records.</p>
+    <p>
+        <button type="button">View Semester Grades</button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="button">Download Class Timetable</button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button type="button">Pay Outstanding Tuition</button>
+    </p>
+
+    <h2 id="announcements">Latest Campus Announcements</h2>
+    <ul>
+        <li><b>Final Examinations:</b> The official winter session exam schedule has been posted on the notice board.</li>
+        <br>
+        <li><b>Winter Holidays:</b> The campus will remain fully closed from December 24th until January 3rd.</li>
+        <br>
+        <li><b>Weekly Schedule:</b> The weekly schedule of all batches has been uploaded on the ERP.</li>
+    </ul>
+
+    <h2 id="registration">Course Registration Form</h2>
+    <p>Please fill out this form completely to request your elective for this semester.</p>
+    
+    <form>
+            Full Name:
+            <input type="text" id="student-name" name="studentName" size="25" placeholder="Enter your full name" required>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Student ID Number:
+            <input type="text" id="student-id" name="studentID" size="25" placeholder="e.g., STU-12345" required>
+            <br><br>
+
+            <label for="semester">Current Semester:</label>
+            <select id="semester" name="semester">
+                <option value="sem1">Semester 1</option>
+                <option value="sem2">Semester 2</option>
+                <option value="sem3">Semester 3</option>
+                <option value="sem4">Semester 4</option>
+            </select><br><br>
+
+            <b>Choose an Elective Subject:</b>
+            <br><br>
+            <input type="radio">
+            Introduction to Data Science
+            &nbsp;
+            <input type="radio">
+            Business Management Basics
+            &nbsp;
+            <input type="radio">
+            Fundamentals of Cyber Security
+            <br>
+
+        <p>
+            <label for="remarks">Additional Comments / Queries:</label><br>
+            <textarea id="remarks" name="remarks" rows="3" cols="65" placeholder="Type your message here..."></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Reset Form Fields">
+        </p>
+    </form>
+
+    <h2 id="alerts">Portal Alerts & System Feedback</h2>
+    <p><b>[SUCCESS FEEDBACK]:</b> Your form inputs have been verified and submitted successfully to the academic office.</p>
+    <p><b>[NOTIFICATION ALERT]:</b> Please make sure to clear any outstanding library fines before exam registration closes.</p>
+
+    <footer align="center">2026 University Portal System. All rights reserved.</footer>
+</body>
+</html>
