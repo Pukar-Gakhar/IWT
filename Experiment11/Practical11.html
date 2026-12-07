@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practical 11 - Types of CSS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .internal-box {
+            background-color: #e3f2fd;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+
+        h2 {
+            color: rgb(13, 71, 161);
+            font-size: 1.35rem;
+            text-decoration: underline;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .italic-text {
+            color: green;
+            font-style: italic;
+            font-size: 1.05em;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="background-color: #1a237e; color: white; text-align: center; padding: 18px; font-size: 26px; margin-bottom: 14px;">
+        Understanding Cascading Style Sheets (CSS)
+    </h1>
+
+    <div class="internal-box">
+        <h2>1. Inline CSS</h2>
+        <p class="italic-text">
+            Inline CSS is used to apply a unique style directly to a single HTML element by adding the style attribute inside its opening tag.
+        </p>
+        <p>
+            Because inline rules are placed right on the element itself, they hold the highest priority and override other styles. Developers mainly use inline CSS for quick visual testing or one-time adjustments, as using it everywhere makes large webpages cluttered and difficult to maintain.
+        </p>
+    </div>
+
+    <div class="external-box">
+        <h2>2. Internal CSS</h2>
+        <p id="red-text">
+            Internal CSS is defined inside a style block placed within the head section of an HTML document.
+        </p>
+        <p>
+            This approach keeps style rules separated from the body content while keeping everything inside a single file. It works best when a standalone webpage requires its own distinct layout, colors, and typography that will not be shared with other pages.
+        </p>
+        <p class="uppercase-text">
+            internal styles apply exclusively to the html file in which they are written.
+        </p>
+    </div>
+
+    <div class="external-box">
+        <h2>3. External CSS</h2>
+        <p>
+            External CSS places all styling rules inside a dedicated .css file that connects to HTML pages through the link element. It is the standard industry practice for multi-page websites because updating a single stylesheet refreshes the appearance of the entire site instantly.
+        </p>
+        <p>
+            Separating structure (HTML) from presentation (CSS) keeps code clean, reduces file repetition, and helps browsers load pages faster through stylesheet caching.
+        </p>
+    </div>
+
+</body>
+</html>

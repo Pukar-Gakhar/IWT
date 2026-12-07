@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    width: 90%;
+    margin: 20px auto;
+    color: #222222;
+}
+
+.external-box {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 18px;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#red-text {
+    color: crimson;
+    font-weight: bold;
+}
+
+.uppercase-text {
+    color: darkorange;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
