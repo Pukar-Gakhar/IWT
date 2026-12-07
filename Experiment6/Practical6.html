@@ -1,0 +1,113 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Student Registration</title>
+    </head>
+    <body bgcolor="beige">
+        <h1>Student Registration Form</h1>
+        <form>
+            <h2>Personal Details</h2>
+            Student Name: <input type = "text" size="15"/>
+            &emsp;&emsp;
+            Age: <input type="text" size="15"/>
+            &emsp;&emsp;&emsp;
+            Gender:
+            Male<input type="radio"/>
+            Female<input type="radio"/>
+            <br><br>
+            Date Of Birth: <input type="date"/>
+            &emsp;&emsp;&emsp;
+            Nationality: <input type="text" size="15"/>
+            &emsp;&emsp;
+            <label for="Category">Select Category:</Category>
+            <select name="Category" id="Category">
+            <option value="General">General</option>
+            <option value="OBC">OBC</option>
+            <option value="SC">SC</option>
+            <option value="ST">ST</option>
+            <option value="EWS">EWS</option>
+            </select> 
+            
+            <br><br>
+            Email ID: <input type = "email" size="25"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Password: <input type="password" size="25"/>
+
+            <br>
+
+            <h2>Parent Details</h2>
+            Father's Name: <input type = "text" size="25"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Father's Contact Number: <input type = "text" size="25"/>
+            <br><br>
+            Father's Email ID: <input type = "email" size="25"/>
+            <br><br>
+            Mother's Name: <input type = "text" size="23"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Mother's Contact Number: <input type = "text" size="23"/>
+            <br><br>
+            Mother's Email ID: <input type = "email" size="25"/>
+            <br>
+
+            <h2>Address Details</h2>
+            House No./Flat No.: <input type="text" size="30"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            City: <input type="text" size="30"/>
+            <br><br>
+            Pin Code: <input type="text" size="15"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            State: <input type="text" size="15"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Country: <input type="text"/>
+            <br>
+
+            <h2>Course Details</h2>
+            <label for="Course">Select Course: </label>
+            <select name="Course" id="Course">
+            <option value="BE CSE">BE CSE</option>
+            <option value="BE CSE AI/ML">BE CSE AI/ML</option>
+            <option value="BE CSE AI & FT">BE CSE AI & FT</option>
+            </select>
+            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            <label for="Year">Select Current Year: </label>
+            <select name="Year" id="Year">
+            <option value="Year 1">Year 1</option>
+            <option value="Year 2">Year 2</option>
+            <option value="Year 3">Year 3</option>
+            <option value="Year 4">Year 4</option>
+            </select>
+
+            <br>
+            <h2>Document Status</h2>
+            Please tick the documents you have successfully submitted:
+            <br><br>
+            Aadhaar Card<input type="checkbox"/>
+            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            Class 10 Marksheet<input type="checkbox"/>
+            &emsp;
+            Class 12 Marksheet<input type="checkbox"/>
+            &emsp;
+            Migration Certificate<input type="checkbox"/>
+            <br><br>
+            School Leaving Certificate<input type="checkbox"/>
+            &emsp;&emsp;
+            Character Certificate<input type="checkbox"/>
+            &emsp;&emsp;
+            JEE Main Scorecard<input type="checkbox"/>
+            <br><br>
+            Medical Fitness Certificate<input type="checkbox"/>
+            <br><br>
+
+            Please upload your latest coloured photogarph.
+            &emsp;&emsp;&emsp;
+            <input type="file"accept=".jpg,.jpeg">
+
+            <br><br>
+            <input type="checkbox">I hereby declare that all the information provided above is true and accurate to the best of my knowledge.
+
+            <br><br>
+            <input type = "reset">&emsp;&emsp;&emsp;&emsp;<input type = "submit">
+
+        </form>
+    </body>
+</html>
