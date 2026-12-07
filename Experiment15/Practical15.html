@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Campus News Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f6;
+            margin: 1.5vw;
+            color: #222222;
+        }
+
+        .header {
+            background-color: #0d47a1;
+            color: #ffffff;
+            text-align: center;
+            padding: 2.2vh 2vw;
+            width: 94%;
+            margin: 0 auto;
+            border-bottom: 5px solid #ffb300;
+            box-sizing: border-box;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        .breaking-box {
+            background-color: #fff8e1;
+            border: 2px solid #ffb300;
+            border-left: 8px solid #e65100;
+            padding: 14px 18px;
+            width: 94%;
+            margin: 0 auto 14px auto;
+            box-sizing: border-box;
+        }
+
+        .breaking-box h2 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: #e65100;
+            font-size: 1.2rem;
+        }
+
+        .news-box {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-left: 6px solid #0d47a1;
+            padding: 15px 18px;
+            width: 94%;
+            margin: 0 auto 14px auto;
+            box-sizing: border-box;
+        }
+
+        .badge {
+            background-color: #e3f2fd;
+            color: #0d47a1;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 3px 8px;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+
+        .news-box h2 {
+            margin-top: 2px;
+            margin-bottom: 6px;
+            color: #0d47a1;
+            font-size: 1.25rem;
+        }
+
+        p {
+            font-size: 0.95em;
+            line-height: 1.5;
+            margin-top: 4px;
+            margin-bottom: 0;
+        }
+
+        .footer {
+            background-color: #0d47a1;
+            color:black;
+            text-align: center;
+            padding: 12px;
+            width: 94%;
+            margin: 0 auto;
+            font-size: 0.9em;
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.6rem;
+            }
+            .header, .edition-bar, .breaking-box, .news-box, .footer {
+                width: 98%;
+            }
+        }
+
+        @media (max-width: 500px) {
+            body {
+                margin: 3vw;
+            }
+            .header h1 {
+                font-size: 1.3rem;
+                letter-spacing: 1px;
+            }
+            .news-box h2 {
+                font-size: 1.1rem;
+            }
+            .news-box, .breaking-box {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>THE DAILY NEWS</h1>
+    </div>
+
+    <div class="breaking-box">
+        <h2>BREAKING NEWS:</h2>
+        <p>India's semiconductor mission approves three new chip-packaging units; Sensex climbs 420 points in morning trade.</p>
+    </div>
+
+    <div class="news-box">
+        <div class="badge">CAMPUS TECH</div>
+        <h2>National Inter-University Hackathon Registrations Open</h2>
+        <p>Over 450 student teams will compete in a 36-hour sprint focused on smart campus sustainability and healthcare.</p>
+    </div>
+
+    <div class="news-box">
+        <div class="badge">SCIENCE</div>
+        <h2>ISRO Announces Student CubeSat Payload Challenge</h2>
+        <p>Engineering teams can now submit lightweight weather-monitoring satellite designs for next year's PSLV mission.</p>
+    </div>
+
+    <div class="news-box">
+        <div class="badge">PUNJAB</div>
+        <h2>Solar Microgrids Expand Across Rural Punjab Villages</h2>
+        <p>Community-owned solar storage stations now deliver uninterrupted daytime power to locals.</p>
+    </div>
+
+    <div class="news-box">
+        <div class="badge">BUSINESS</div>
+        <h2>IT Services Exports Grow 8.4% in Third Quarter</h2>
+        <p>Strong enterprise demand for cloud migration and cybersecurity audits lifted quarterly software export revenues.</p>
+    </div>
+
+    <div class="news-box">
+        <div class="badge">POLITICS</div>
+        <h2>BJP and Akali Dal Announce Alliance for Punjab Assembly Election</h2>
+        <p>Six years after parting ways over the farm laws, the BJP and Shiromani Akali Dal reunited ahead of the Punjab election.</p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 The Daily News | All Rights Reserved
+    </div>
+
+</body>
+</html>
