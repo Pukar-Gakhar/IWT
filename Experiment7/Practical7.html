@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration</title>
+    </head>
+    <body bgcolor="beige">
+        <h1>Student Registration Form</h1>
+        <form>
+            <h2>Personal Details</h2>
+            Student Name: <input type = "text" minlength="5" maxlength="20" placeholder="e.g. John Doe" size="18" required/>
+            &emsp;&emsp;
+            Age: <input type="text" size="15" maxlength="2" placeholder="e.g. 18"/>
+            &emsp;&emsp;&emsp;
+            Gender:
+            Male<input type="radio"/>
+            Female<input type="radio"/>
+            <br><br>
+            Date Of Birth: <input type="date" min="2005-01-01" max="2011-01-01"/>
+            &emsp;&emsp;&emsp;&emsp;
+            Nationality: <input type="text" maxlength="10" size="11" placeholder="e.g. Indian"/>
+            &emsp;&emsp;
+            <label for="Category">Select Category:</Category>
+            <select name="Category" id="Category">
+            <option value="General">General</option>
+            <option value="OBC">OBC</option>
+            <option value="SC">SC</option>
+            <option value="ST">ST</option>
+            <option value="EWS">EWS</option>
+            </select> 
+            
+            <br><br>
+            Email ID: <input type = "email" size="22" maxlength="25" placeholder="example@domain.com"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Password: <input type="password" size="22" maxlength="20" placeholder="Enter a secure password"/>
+
+            <br>
+
+            <h2>Parent Details</h2>
+            Father's Name: <input type = "text" size="25" minlength="5" maxlength="20" placeholder="e.g. Robert Doe" required/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Father's Contact Number: <input type = "text" size="23" maxlength="10" placeholder="e.g. 8765432109" required/>
+            <br><br>
+            Father's Email ID: <input type = "email" size="23" maxlength="25" placeholder="father@example.com"/>
+            <br><br>
+            Mother's Name: <input type = "text" size="25" minlength="5" maxlength="20" placeholder="e.g. Jane Doe" required/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Mother's Contact Number: <input type = "text" size="21" maxlength="10" placeholder="e.g. 9876543210" required/>
+            <br><br>
+            Mother's Email ID: <input type = "email" size="23" maxlength="25" placeholder="mother@example.com"/>
+            <br>
+
+            <h2>Address Details</h2>
+            House No./Flat No.: <input type="text" size="30" maxlength="10" size="20" placeholder="e.g. Flat No. 452, Green Avenue"/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            City: <input type="text" size="30" size="20" placeholder="e.g. Noida" required/>
+            <br><br>
+            Pin Code: <input type="text" pattern="[0-9] {6}" placeholder="e.g. 110001 " size="10" required/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            State: <input type="text" placeholder="e.g. Uttar Pradesh" required/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Country: <input type="text" placeholder="e.g. India" required/>
+            <br>
+
+            <h2>Course Details</h2>
+            <label for="Course">Select Course: </label>
+            <select name="Course" id="Course">
+            <option value="BE CSE">BE CSE</option>
+            <option value="BE CSE AI/ML">BE CSE AI/ML</option>
+            <option value="BE CSE AI & FT">BE CSE AI & FT</option>
+            </select>
+            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            <label for="Year">Select Current Year: </label>
+            <select name="Year" id="Year">
+            <option value="Year 1">Year 1</option>
+            <option value="Year 2">Year 2</option>
+            <option value="Year 3">Year 3</option>
+            <option value="Year 4">Year 4</option>
+            </select>
+
+            <br>
+            <h2>Document Status</h2>
+            Please tick the documents you have successfully submitted:
+            <br><br>
+            Aadhaar Card<input type="checkbox"/>
+            &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+            Class 10 Marksheet<input type="checkbox"/>
+            &emsp;
+            Class 12 Marksheet<input type="checkbox"/>
+            &emsp;
+            Migration Certificate<input type="checkbox"/>
+            <br><br>
+            School Leaving Certificate<input type="checkbox"/>
+            &emsp;&emsp;
+            Character Certificate<input type="checkbox"/>
+            &emsp;&emsp;
+            JEE Main Scorecard<input type="checkbox"/>
+            <br><br>
+            Medical Fitness Certificate<input type="checkbox"/>
+            <br><br>
+
+            Please upload your latest coloured photogarph.
+            &emsp;&emsp;&emsp;
+            <input type="file"accept=".jpg,.jpeg" required>
+
+            <br><br>
+            <input type="checkbox" required>I hereby declare that all the information provided above is true and accurate to the best of my knowledge.
+
+            <br><br>
+            <input type = "reset">&emsp;&emsp;&emsp;&emsp;<input type = "submit">
+
+        </form>
+    </body>
+</html>
