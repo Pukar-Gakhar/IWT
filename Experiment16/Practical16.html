@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>City Public Library Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef5f5;
+            margin: 15px;
+            color: #222222;
+        }
+
+        ::selection {
+            background-color: #ff6f61;
+            color: #ffffff;
+        }
+
+        .header {
+            background-color: #00695c;
+            color: #ffffff;
+            text-align: center;
+            padding: 16px;
+            width: 92%;
+            margin: 0 auto 12px auto;
+            border-bottom: 5px solid #ff6f61;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #cce0dd;
+            border-left: 6px solid #00897b;
+            padding: 13px 18px;
+            width: 92%;
+            margin: 0 auto 11px auto;
+            box-sizing: border-box;
+        }
+
+        .card-coral {
+            border-left: 6px solid #ff6f61;
+            background-color: #fff9f8;
+        }
+
+        .card-amber {
+            border-left: 6px solid #f57c00;
+            background-color: #fffdf7;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: #004d40;
+            font-size: 18px;
+        }
+
+        .new-topic::after {
+            content: " [NEW ARRIVALS]";
+            color: #d84315;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .event-note::before {
+            content: "➔ ";
+            color: #ff6f61;
+            font-weight: bold;
+        }
+
+        .intro-para::first-letter {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d84315;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.45;
+            margin-top: 4px;
+            margin-bottom: 6px;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin-top: 6px;
+            margin-bottom: 4px;
+        }
+
+        ul li {
+            padding: 4px 8px;
+            font-size: 14px;
+        }
+
+        ul li:first-child {
+            font-weight: bold;
+            color: #00695c;
+            background-color: #e0f2f1;
+        }
+
+        ul li:nth-child(even) {
+            background-color: #f5f9f9;
+        }
+
+        ul li:last-child {
+            color: #bf360c;
+            font-weight: bold;
+        }
+
+        a {
+            color: #00695c;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 12px;
+            padding: 5px 10px;
+            background-color: #e0f2f1;
+            display: inline-block;
+        }
+
+        a:hover {
+            background-color: #ff6f61;
+            color: #ffffff;
+        }
+
+        input {
+            padding: 7px 10px;
+            border: 2px solid #b2dfdb;
+            width: 240px;
+            margin-right: 8px;
+        }
+
+        input:focus {
+            border-color: #ff6f61;
+            background-color: #fff3e0;
+            outline: none;
+        }
+
+        button {
+            background-color: #00695c;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #d84315;
+        }
+
+        .footer {
+            background-color: #004d40;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            width: 92%;
+            margin: 0 auto;
+            font-size: 13px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 style="margin: 0; font-size: 24px;">Chandigarh Central Public Library</h1>
+        <p style="margin: 5px 0 0 0; color: #b2dfdb;">Community Reading Room, Digital Archives & Book Club</p>
+    </div>
+
+    <div class="card">
+        <h2 class="new-topic">1. Featured Book Collections & Catalogues</h2>
+        <p class="intro-para">Welcome to our neighborhood knowledge hub offering thousands of fiction novels, science encyclopedias, and competitive exam guides. Browse any reading section below to explore available titles:</p>
+        <p>
+            <a href="#fiction">Classic Fiction</a>
+            <a href="#science">Science & Tech</a>
+            <a href="#history">World History</a>
+            <a href="#magazines">Periodicals</a>
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>2. Library Membership & Borrowing Rules</h2>
+        <p>Please follow these standard reading room guidelines to ensure a quiet and comfortable environment for every visitor:</p>
+        <ul>
+            <li>Rule 1: Carry your active library membership card when issuing or returning books</li>
+            <li>Maintain strict silence inside the main reference hall and digital study zone</li>
+            <li>Borrowed books may be kept for up to 14 days with one online renewal option</li>
+            <li>Important: Return overdue books on time to avoid late fees and account holds</li>
+        </ul>
+    </div>
+
+    <div class="card card-coral">
+        <h2>3. Weekend Readers Club & Author Events</h2>
+        <p class="event-note"><strong>Saturday Book Discussion:</strong> Join fellow readers this Saturday at 4:00 PM in Hall B to discuss modern Indian short stories.</p>
+        <p class="event-note"><strong>Creative Writing Circle:</strong> Local authors will host an interactive storytelling and poetry session every Sunday morning.</p>
+    </div>
+
+    <div class="card">
+        <h2>4. Quick Book & Author Catalogue Search</h2>
+        <p>Enter a book title, author name, or ISBN no. below to check shelf availability in our main branch:</p>
+        <form>
+            <input type="text" placeholder="Search by book title or author...">
+            <button type="button">Find Book</button>
+        </form>
+    </div>
+
+    <div class="card card-amber">
+        <h2>5. Reading Hall Timings & Helpdesk</h2>
+        <p>Our main reading room and Wi-Fi study lounge are open Monday through Sunday from 8:30 AM to 8:00 PM. For new membership registration or digital archive access, please visit the front reception desk on the ground floor.</p>
+    </div>
+
+    <div class="footer">
+        Chandigarh Central Public Library | Sector 17 | Open All 7 Days
+    </div>
+
+</body>
+</html>
