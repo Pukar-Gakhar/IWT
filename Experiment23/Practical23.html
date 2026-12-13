@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Maintenance</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 15px;
+            color: #222222;
+        }
+
+        .page-container {
+            width: 92%;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: #7f1d1d;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+        }
+
+        header h1 {
+            margin: 0 0 5px 0;
+            font-size: 24px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 13.5px;
+            color: #fee2e2;
+        }
+
+        nav {
+            background-color: #991b1b;
+            text-align: center;
+            padding: 9px;
+            margin-bottom: 16px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            margin: 0 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 16px;
+            padding: 12px 15px;
+            border: 1px solid #cccccc;
+            background-color: #fafafa;
+        }
+
+        h2 {
+            color: #7f1d1d;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 8px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid #7f1d1d;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 4px 0 0 0;
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 6px;
+            font-size: 13.5px;
+        }
+
+        th, td {
+            border: 1px solid #9e9e9e;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #fee2e2;
+            color: #7f1d1d;
+        }
+
+        .portal-link {
+            color: #7f1d1d;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #7f1d1d;
+            color: #ffffff;
+            text-align: center;
+            padding: 11px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <header>
+            <h1>Website Maintenance & Quality Assurance Guide</h1>
+            <p>Essential Steps to Keep a Live Website Accurate, Accessible & Error-Free</p>
+        </header>
+
+        <nav aria-label="Primary Guide Navigation">
+            <a href="#overview">Why Maintain</a>
+            <a href="#steps">Key Tasks</a>
+            <a href="#schedule">Routine Schedule</a>
+            <a href="#tools">Validation Tools</a>
+        </nav>
+
+        <main>
+            <section id="overview">
+                <h2>1. Why Regular Website Maintenance Matters</h2>
+                <p>Deploying a website is only the first step; ongoing maintenance keeps information accurate, prevents broken user experiences, and ensures pages load reliably across modern browsers.</p>
+                <p>A well-maintained static website stays fast, remains accessible to users with assistive technologies, and adapts smoothly as new mobile and tablet screen sizes emerge.</p>
+            </section>
+
+            <section id="steps">
+                <h2>2. Core Steps to Maintain a Deployed Website</h2>
+                <ul>
+                    <li><strong>Update Webpage Content:</strong> Refresh dates, schedules, contact details, and announcements so visitors always see current information.</li>
+                    <li><strong>Check & Fix Broken Links:</strong> Test all internal navigation anchors and external URLs to ensure zero 404 "Page Not Found" errors.</li>
+                    <li><strong>Verify Accessibility & Responsiveness:</strong> Confirm descriptive image <code>alt</code> text, readable color contrast, and clean layout scaling across mobile, tablet, and desktop screens.</li>
+                </ul>
+            </section>
+
+            <section id="schedule">
+                <h2>3. Recommended Website Maintenance Schedule</h2>
+                <table>
+                    <tr>
+                        <th>Maintenance Task</th>
+                        <th>Recommended Frequency</th>
+                        <th>Primary Goal</th>
+                    </tr>
+                    <tr>
+                        <td>Content & Announcement Updates</td>
+                        <td>Weekly / Monthly</td>
+                        <td>Keep schedules, news, and contact details accurate</td>
+                    </tr>
+                    <tr>
+                        <td>Broken Link & Code Validation Audit</td>
+                        <td>After Every Major Edit</td>
+                        <td>Prevent dead links and HTML5/CSS3 syntax errors</td>
+                    </tr>
+                    <tr>
+                        <td>Mobile & Accessibility Testing</td>
+                        <td>Quarterly</td>
+                        <td>Ensure smooth viewing across all devices and screen readers</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="tools">
+                <h2>4. Official Validation & Testing Resources</h2>
+                <p><strong>Markup Check:</strong> <a class="portal-link" href="https://w3.org" target="_blank">W3C HTML Validator</a> | <strong>Stylesheet Check:</strong> <a class="portal-link" href="https://w3.org" target="_blank">W3C CSS Validator</a> | <strong>Live Hosting:</strong> <a class="portal-link" href="https://github.com" target="_blank">GitHub Pages</a></p>
+            </section>
+        </main>
+
+        <footer>
+            Web Engineering Maintenance Guide | Practical 23 | Chitkara University
+        </footer>
+    </div>
+
+</body>
+</html>
