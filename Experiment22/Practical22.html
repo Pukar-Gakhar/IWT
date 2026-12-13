@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Developer Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            margin: 15px;
+            color: #222222;
+        }
+
+        .page-container {
+            width: 92%;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: #1b4332;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px 15px 15px 15px;
+        }
+
+        header h1 {
+            margin: 0 0 6px 0;
+            font-size: 25px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 13.5px;
+            color: #d8f3dc;
+        }
+
+        nav {
+            background-color: #2d6a4f;
+            text-align: center;
+            padding: 9px;
+            margin-bottom: 16px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            margin: 0 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: #1b4332;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 8px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid #1b4332;
+        }
+
+        .section-block {
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 13.5px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .two-col-wrapper {
+            width: 100%;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .info-box {
+            display: inline-block;
+            vertical-align: top;
+            text-align: left;
+            width: 48.5%;
+            border: 1px solid #9e9e9e;
+            padding: 14px;
+            background-color: #fafafa;
+        }
+
+        .info-box-left {
+            margin-right: 2%;
+        }
+
+        .info-box h3 {
+            color: #1b4332;
+            font-size: 16px;
+            margin-top: 0;
+            margin-bottom: 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #bdbdbd;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 0;
+            font-size: 13.5px;
+            line-height: 1.55;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 6px;
+            font-size: 13px;
+        }
+
+        th, td {
+            border: 1px solid #9e9e9e;
+            padding: 7px 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #d8f3dc;
+            color: #1b4332;
+        }
+
+        .contact-link {
+            color: #1b4332;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #1b4332;
+            color: #ffffff;
+            text-align: center;
+            padding: 11px;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <header>
+            <h1>Aarav Sharma — Web Developer Portfolio</h1>
+            <p>B.E. Computer Science & Engineering | Hosted Live via GitHub Pages</p>
+        </header>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills & Tools</a>
+            <a href="#deployments">Live Repositories</a>
+            <a href="#milestones">Achievements</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <section class="section-block" id="about">
+            <h2>About My Development Journey</h2>
+            <p>I am a first-year Computer Science undergraduate focused on building clean, accessible, and responsive static websites alongside structured C programs. Every project in my portfolio is version-controlled in public GitHub repositories and tested across desktop and mobile viewports.</p>
+            <p>Currently exploring modern frontend layout techniques, web accessibility standards, and cloud static hosting workflows to prepare for open-source contributions, university hackathons, and software engineering internships.</p>
+        </section>
+
+        <div class="two-col-wrapper" id="skills">
+            <div class="info-box info-box-left">
+                <h3>Core Technical Skills</h3>
+                <ul>
+                    <li>Semantic HTML5 & Accessible Forms</li>
+                    <li>CSS3 Flexbox, Grid & Responsive Queries</li>
+                    <li>Bootstrap 5 Layout Components</li>
+                    <li>Structured C Programming & Pointers</li>
+                    <li>2D Arrays, Strings & User-Defined Structures</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>Hosting & Workflow Tools</h3>
+                <ul>
+                    <li>Git Version Control & Commit History</li>
+                    <li>Public GitHub Repository Management</li>
+                    <li>GitHub Pages Static Site Deployment</li>
+                    <li>Browser DevTools & W3C Validation</li>
+                    <li>Visual Studio Code & GCC Compiler</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="section-block" id="deployments">
+            <h2>Deployed Projects & GitHub Repositories</h2>
+            <table>
+                <tr>
+                    <th>Project Title</th>
+                    <th>Repository Name</th>
+                    <th>Hosting Platform</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Web Technologies Lab Portfolio (24 Practicals)</td>
+                    <td>IWT</td>
+                    <td>GitHub Pages (HTTPS)</td>
+                    <td>Live</td>
+                </tr>
+                <tr>
+                    <td>Structured Programming Archive</td>
+                    <td>SPC</td>
+                    <td>GitHub Public Repo</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>Student Academic Performance Dashboard</td>
+                    <td>IWT / Practical</td>
+                    <td>GitHub Pages (HTTPS)</td>
+                    <td>Live</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="section-block" id="milestones">
+            <h2>Academic Milestones & Campus Activities</h2>
+            <ul>
+                <li><strong>Open-Source Lab Archive:</strong> Published over 75 combined C programming and web development practicals with full documentation.</li>
+                <li><strong>ACM Student Chapter Member:</strong> Actively participating in weekly peer code reviews and frontend design workshops.</li>
+            </ul>
+        </section>
+
+        <section class="section-block" id="contact">
+            <h2>Connect & Repository Links</h2>
+            <p><strong>Campus Location:</strong> Rajpura, Punjab | <strong>GitHub Profile:</strong> <a class="contact-link" href="https://github.com" target="_blank">https://github.com</a> | <strong>Email:</strong> <a class="contact-link" href="mailto:aarav.cse@chitkara.edu.in">aarav.cse@chitkara.edu.in</a></p>
+        </section>
+
+        <footer>
+            &copy; 2026 Aarav Sharma | Deployed Static Website on GitHub Pages
+        </footer>
+    </div>
+
+</body>
+</html>
