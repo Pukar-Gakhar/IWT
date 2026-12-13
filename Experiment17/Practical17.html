@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Space Exploration & Astronomy Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef1f8;
+            margin: 12px;
+            color: #222222;
+        }
+
+        @keyframes cosmicGlow {
+            0% { background-color: #1a237e; }
+            50% { background-color: #4a148c; }
+            100% { background-color: #1a237e; }
+        }
+
+        .banner {
+            animation: cosmicGlow 5s infinite;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            width: 92%;
+            margin: 0 auto 10px auto;
+            border-bottom: 4px solid #ffb300;
+            box-sizing: border-box;
+        }
+
+        @keyframes badgePulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+
+        .mission-badge {
+            display: inline-block;
+            background-color: #ffb300;
+            color: #1a237e;
+            font-weight: bold;
+            font-size: 11px;
+            padding: 4px 12px;
+            margin-top: 6px;
+            animation: badgePulse 2s infinite;
+        }
+
+        .cards-row {
+            text-align: center;
+            width: 94%;
+            margin: 0 auto;
+        }
+
+        .space-card {
+            display: inline-block;
+            vertical-align: top;
+            text-align: left;
+            width: 45%;
+            background-color: #ffffff;
+            border: 2px solid #d1d9e6;
+            border-top: 4px solid #4a148c;
+            padding: 13px;
+            margin: 6px;
+            box-sizing: border-box;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .space-card:hover {
+            transform: translateY(-6px);
+            background-color: #f3e5f5;
+        }
+
+        .space-card h2 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            color: #1a237e;
+            font-size: 16px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 155px;
+            border: 2px solid #1a237e;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03) rotate(1.5deg);
+        }
+
+        p {
+            font-size: 13px;
+            line-height: 1.45;
+            margin-top: 6px;
+            margin-bottom: 6px;
+        }
+
+        .explore-btn {
+            background-color: #1a237e;
+            color: #ffffff;
+            border: none;
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 4px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .explore-btn:hover {
+            background-color: #e65100;
+            transform: scale(1.06);
+        }
+
+        .info-panel {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            border-left: 6px solid #ffb300;
+            padding: 12px 16px;
+            width: 91%;
+            margin: 8px auto;
+            box-sizing: border-box;
+        }
+
+        .milestone-panel {
+            background-color: #eef3fc;
+            border: 1px solid #c5cae9;
+            border-left: 6px solid #1a237e;
+            padding: 12px 16px;
+            width: 91%;
+            margin: 8px auto;
+            box-sizing: border-box;
+        }
+
+        .workshop-panel {
+            background-color: #f8f5ff;
+            border: 1px solid #d1c4e9;
+            border-left: 6px solid #4a148c;
+            padding: 12px 16px;
+            width: 91%;
+            margin: 8px auto 10px auto;
+            box-sizing: border-box;
+        }
+
+        h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            color: #4a148c;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-top: 4px;
+            margin-bottom: 0;
+            padding-left: 18px;
+            font-size: 13px;
+            line-height: 1.45;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .footer {
+            background-color: #1a237e;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            width: 91%;
+            margin: 0 auto;
+            font-size: 13px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <h1 style="margin: 0; font-size: 23px;">National Space & Astronomy Observatory</h1>
+        <p style="margin: 4px 0 2px 0; color: #e0e0e0; font-size: 13px;">Interactive Space Science Exhibition, Digital Planetarium &amp; Research Archive</p>
+        <div class="mission-badge">LIVE EXHIBITION: DEEP SPACE & PLANETARY MISSIONS</div>
+    </div>
+
+    <div class="cards-row">
+        <div class="space-card">
+            <h2>1. Deep Space Nebula & Star Clusters</h2>
+            <img class="gallery-img" src="https://cdn.mos.cms.futurecdn.net/AoWXgnHSxAAPxqymPQMQYL-1920-80.jpg" alt="Colorful deep space nebula">
+            <p>Explore high-resolution infrared and optical telescope captures of distant star-forming nebulae, glowing gas clouds, and spiral galaxies across our observable universe.</p>
+            <button class="explore-btn" type="button">View Star Map</button>
+        </div>
+
+        <div class="space-card">
+            <h2>2. Orbital Satellites & Earth Observation</h2>
+            <img class="gallery-img" src="https://www.nasa.gov/wp-content/uploads/2023/03/blackmarble_2016_americas_composite-1.png" alt="Earth from orbit at night">
+            <p>Discover how modern low-Earth orbit satellites monitor global weather patterns, ocean temperatures, climate shifts, and deep-space relay communications.</p>
+            <button class="explore-btn" type="button">Mission Details</button>
+        </div>
+    </div>
+
+    <div class="info-panel">
+        <h3>Weekend Planetarium Shows & Night Sky Observation</h3>
+        <p style="margin-bottom: 0;">Join our guided telescope viewing sessions every Saturday evening from 7:00 PM to 9:30 PM on the main observatory terrace. Visitors can observe Saturn's rings, lunar craters, Jupiter's Galilean moons, and seasonal constellations alongside resident astronomy educators.</p>
+    </div>
+
+    <div class="milestone-panel">
+        <h3>Featured Space Research & Observatory Highlights</h3>
+        <p style="margin-bottom: 0;">Our newly upgraded 16-inch optical reflector dome streams live deep-sky telemetry directly to the main visitor gallery. Guests can also walk through life-sized spacecraft models, inspect authentic meteorite fragments, and track active interplanetary probes in real time.</p>
+    </div>
+
+    <div class="workshop-panel">
+        <h3>Upcoming Student Astronomy Workshops & Gallery Timings</h3>
+        <ul>
+            <li><strong>Rocket Propulsion & Telemetry Basics:</strong> Interactive model demonstration every Wednesday at 3:00 PM in Hall A.</li>
+            <li><strong>Astrophotography for Beginners:</strong> Learn how to capture night-sky constellations using standard DSLR cameras on Fridays.</li>
+            <li><strong>Satellite Tracking & Radio Signals:</strong> Live demonstration of decoding weather satellite transmissions every Sunday morning.</li>
+            <li><strong>School & College Group Visits:</strong> Special guided planetarium tours available with advance registration.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        National Space & Astronomy Observatory | Open Tuesday to Sunday | 10:00 AM - 9:30 PM
+    </div>
+
+</body>
+</html>
